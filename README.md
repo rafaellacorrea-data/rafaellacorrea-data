@@ -25,7 +25,7 @@ Atuo no ciclo completo de BI: do levantamento de requisitos com as áreas de neg
 ### Projetos
 | Projeto | Ferramentas | Status |
 |---|---|---|
-| Painel mobile de desempenho de parceiros | Qlik Sense · Section Access · Set Analysis | Em desenvolvimento |
+| Apps Qlik de consórcio: mobile do parceiro e painel gerencial | Qlik Sense · Section Access · Set Analysis | Em desenvolvimento |
 | [BI Toolkit](https://github.com/rafaellacorrea-data/bi-toolkit) | DAX · Qlik · SQL | Em construção |
 
 > Todos os projetos usam dados fictícios ou públicos e são documentados de ponta a ponta: contexto de negócio, qualidade dos dados, modelo, regras e resultados.
